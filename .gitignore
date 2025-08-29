@@ -1,0 +1,5 @@
+holdings.json
+yahoo_dividends.ics
+div_cache.json
+__pycache__/
+*.pyc
